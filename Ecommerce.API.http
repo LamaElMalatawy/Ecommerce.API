@@ -1,0 +1,96 @@
+@hostAddress = http://localhost:5115
+
+### Get all categories
+GET {{hostAddress}}/api/categories
+Accept: application/json
+
+### Get category by id
+GET {{hostAddress}}/api/categories/1
+Accept: application/json
+
+### Create a new category
+POST {{hostAddress}}/api/categories
+Content-Type: application/json
+
+{
+  "name": "New Category",
+  "description": "Description of the new category"
+}
+
+### Update a category
+PUT {{hostAddress}}/api/categories/1
+Content-Type: application/json
+
+{
+  "name": "Updated Category",
+  "description": "Updated description"
+}
+
+### Delete a category
+DELETE {{hostAddress}}/api/categories/1
+
+###
+
+### Get all products
+GET {{hostAddress}}/api/products
+Accept: application/json
+
+### Get product by id
+GET {{hostAddress}}/api/products/1
+Accept: application/json
+
+### Create a new product
+POST {{hostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "New Product",
+  "description": "Description of the new product",
+  "price": 99.99,
+  "categoryId": 1
+}
+
+### Update a product
+PUT {{hostAddress}}/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Updated Product",
+  "description": "Updated description",
+  "price": 149.99,
+  "categoryId": 1
+}
+
+### Delete a product
+DELETE {{hostAddress}}/api/products/1
+
+###
+
+### Get all orders
+GET {{hostAddress}}/api/orders
+Accept: application/json
+
+### Get order by id
+GET {{hostAddress}}/api/orders/1
+Accept: application/json
+
+### Create a new order
+POST {{hostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  "totalAmount": 199.99
+}
+
+### Update an order
+PUT {{hostAddress}}/api/orders/1
+Content-Type: application/json
+
+{
+  "totalAmount": 299.99
+}
+
+### Delete an order
+DELETE {{hostAddress}}/api/orders/4
+
+###
